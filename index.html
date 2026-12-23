@@ -1,196 +1,219 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio — Neda Bouguenna</title>
-<meta name="description" content="Portfolio de Neda Bouguenna : projets en informatique, conception 3D (SolidWorks), programmation Arduino, impression 3D et machine virtuelle Linux.">
-<meta name="author" content="Neda Bouguenna">
-<meta name="theme-color" content="#1b2430">
-<meta property="og:title" content="Portfolio — Neda Bouguenna">
-<meta property="og:description" content="Projets en informatique, conception 3D et ingénierie.">
-<meta property="og:image" content="s-01.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2430'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='%23e85d1c' text-anchor='middle'%3ENB%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f1f3f6;--ink:#1b2430;--muted:#5d6778;--band:#1b2430;--acc:#e85d1c}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",Calibri,Arial,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
-h1,h2{font-family:"Red Hat Display",Arial,sans-serif;line-height:1.05;margin:0}
-html{scroll-padding-top:64px;scroll-behavior:smooth}
-button{font:inherit;cursor:pointer}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>deadlock-city-never-sleeps-freeze-check - Fix Freezing &amp; Stuttering on Windows</title>
+<meta name="description" content="deadlock-city-never-sleeps-freeze-check is a free troubleshooting guide for Deadlock City Never Sleeps freezing, stuttering and crashes. Check drivers, graphics settings, upscaling and run repeatable crash checks on Windows.">
+<meta name="keywords" content="2026, city-never-sleeps, deadlock, driver-check, freeze-diagnostics, game-freezing, game-guide, game-updates, graphics-settings, pc-gaming, performance, stuttering, troubleshooting, upscaling, windows">
+<meta name="author" content="bit-page">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2937">
+<link rel="canonical" href="https://github.com/bit-page/deadlock-city-never-sleeps-freeze-check">
+<meta property="og:type" content="website">
+<meta property="og:title" content="deadlock-city-never-sleeps-freeze-check - Fix Freezing &amp; Stuttering on Windows">
+<meta property="og:description" content="A simple troubleshooting guide for Deadlock City Never Sleeps freezing, stuttering and repeatable crash checks on Windows. Driver checks, upscaling tips and graphics settings.">
+<meta property="og:url" content="https://github.com/bit-page/deadlock-city-never-sleeps-freeze-check">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="deadlock-city-never-sleeps-freeze-check - Fix Freezing &amp; Stuttering">
+<meta name="twitter:description" content="Freeze diagnostics, driver checks and upscaling fixes for Deadlock City Never Sleeps on Windows.">
 </head>
-<body>
+<body style="margin:0; padding:0; background:#eef2f7; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:#1f2937; line-height:1.7;">
 
-<style>
-header{background:var(--band);color:#fff;padding:clamp(28px,6vw,56px) 16px clamp(24px,5vw,44px)}
-header .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,40px);align-items:center}
-header p.k{color:var(--acc);font-weight:600;margin:0 0 10px}
-header h1{font-size:clamp(34px,6vw,54px)}
-header p.s{color:#c9d6ea;font-size:clamp(16px,2.2vw,19px);margin:14px 0 22px;max-width:36ch}
-header .btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--acc);color:#fff;font-weight:600}
-header .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-header .cover{border:0;padding:0;background:none;display:block;width:100%}
-header .cover img{width:100%;height:auto;border-radius:14px;display:block;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-@media(max-width:760px){header .in{grid-template-columns:minmax(0,1fr)}header .cover{order:-1}}
-</style>
-<header>
-  <div class="in">
-    <div>
-      <p class="k">Portfolio</p>
-      <h1>Neda Bouguenna</h1>
-      <p class="s">Mes projets en informatique, conception 3D et ingénierie : maquettes, prototypes et machine virtuelle Linux.</p>
-      <button class="btn" id="start" type="button">▶ Voir en diaporama</button>
-    </div>
-    <button class="cover" type="button" data-n="1" aria-label="Ouvrir la couverture en grand">
-      <img src="s-01.jpg" alt="Couverture du portfolio" width="1800" height="1013">
-    </button>
-  </div>
+<main style="max-width:860px; margin:0 auto; padding:32px 18px 64px;">
+
+<header style="background:#ffffff; border-radius:18px; padding:36px 30px; box-shadow:0 6px 24px rgba(31,41,55,0.10); margin-bottom:26px; text-align:center;">
+
+<h1 style="font-size:2rem; line-height:1.3; margin:0 0 14px; color:#111827; font-weight:800;">🧊 deadlock-city-never-sleeps-freeze-check - Stop Freezing, Play Smoothly</h1>
+
+<p style="font-size:1.06rem; margin:0 0 26px; color:#4b5563;">A plain-English troubleshooting guide for Deadlock City Never Sleeps freezing, stuttering and repeatable crash checks on Windows. No programming knowledge needed.</p>
+
+<p style="margin:0 0 8px;">
+<a href="https://github.com/bit-page/deadlock-city-never-sleeps-freeze-check/releases" style="display:inline-block; background:linear-gradient(135deg,#2563eb,#7c3aed); color:#ffffff; text-decoration:none; font-size:1.1rem; font-weight:700; padding:16px 34px; border-radius:12px; box-shadow:0 8px 20px rgba(37,99,235,0.32);">⬇️ Download the Guide</a>
+</p>
+
+<p style="margin:14px 0 0; font-size:0.9rem; color:#6b7280;">Visit this link to download the application.</p>
+
 </header>
 
-<style>
-nav{position:sticky;top:0;z-index:5;background:var(--band);border-top:1px solid #2b3644}
-nav .scroll{max-width:1240px;margin:0 auto;display:flex;gap:6px;padding:8px 16px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-nav .scroll::-webkit-scrollbar{display:none}
-nav a{flex:none;color:#fff;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap}
-nav a:hover,nav a:focus-visible{background:var(--acc);outline:none}
-</style>
-<nav aria-label="Projets"><div class="scroll" id="nav"></div></nav>
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
 
-<style>
-main{max-width:1240px;margin:0 auto;padding:16px 16px 56px}
-section{margin-top:clamp(24px,4vw,40px)}
-section h2{font-size:clamp(24px,4vw,36px);margin-bottom:6px}
-section p.d{color:var(--muted);margin:0 0 16px}
-.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(12px,2vw,24px);max-width:1040px}
-.slide{border:0;padding:0;background:none;display:block;width:100%;border-radius:12px;position:relative}
-.slide img{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 4px 18px rgba(27,36,48,.14);aspect-ratio:1800/1013;background:#dfe3e9}
-.slide:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.slide .zoom{position:absolute;right:10px;bottom:10px;background:rgba(27,36,48,.8);color:#fff;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
-@media(hover:hover){.slide .zoom{opacity:0;transition:opacity .2s}.slide:hover .zoom,.slide:focus-visible .zoom{opacity:1}}
-.tip{display:none;margin:0 0 12px;color:var(--muted);font-size:14px}
-@media(max-width:760px){.tip{display:block}}
-</style>
-<main id="main"></main>
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🎯 What This Guide Does For You</h2>
 
-<style>
-#viewer{position:fixed;inset:0;z-index:50;background:#0d1117;display:none;flex-direction:column;color:#fff}
-#viewer.open{display:flex}
-#viewer .bar{display:flex;align-items:center;gap:8px;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top))}
-#viewer .bar span{flex:1;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#viewer .ic{width:44px;height:44px;border:0;border-radius:999px;background:#1f2733;color:#fff;font-size:20px;display:grid;place-items:center}
-#viewer .ic:focus-visible{outline:3px solid var(--acc)}
-#track{flex:1;min-height:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
-#track::-webkit-scrollbar{display:none}
-#track figure{flex:0 0 100%;height:100%;margin:0;scroll-snap-align:center;display:flex;align-items:center;justify-content:center;padding:8px}
-#track img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px}
-#viewer .foot{display:flex;justify-content:center;gap:12px;padding:8px 12px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
-#viewer .foot .ic{width:auto;padding:0 18px;font-size:16px;font-weight:600}
-#viewer .hint{text-align:center;color:#9aa3b2;font-size:13px;margin:0;padding:0 12px}
-@media(orientation:landscape) and (max-height:500px){#viewer .foot,#viewer .hint{display:none}#viewer .bar{position:absolute;top:0;right:0;left:0;z-index:2;justify-content:flex-end}#vtitle{display:none}#track figure{padding:0}}
-@media(orientation:landscape),(min-width:761px){#viewer .hint{display:none}}
-</style>
-<div id="viewer" role="dialog" aria-modal="true" aria-label="Diaporama">
-  <div class="bar">
-    <span id="vtitle"></span>
-    <button class="ic" id="close" type="button" aria-label="Fermer">✕</button>
-  </div>
-  <div id="track"></div>
-  <p class="hint">Astuce : tourne ton téléphone pour voir la diapositive en grand.</p>
-  <div class="foot">
-    <button class="ic" id="prev" type="button" aria-label="Diapositive précédente">←</button>
-    <button class="ic" id="count" type="button" tabindex="-1" aria-live="polite">1 / 23</button>
-    <button class="ic" id="next" type="button" aria-label="Diapositive suivante">→</button>
-  </div>
-</div>
+<p style="margin:0 0 14px; color:#374151;">Deadlock City Never Sleeps is a fast, dark, city-set action game. When it freezes, stutters, or shuts down mid-run, it ruins the session. This project gathers every reliable fix in one place so you can go from "unplayable" back to smooth gameplay without digging through dozens of forum threads.</p>
 
-<script>
-{
-  const parts = [
-    { id: "sommaire", t: "Sommaire", d: "Les quatre projets présentés et les compétences.", s: [2] },
-    { id: "maison", t: "Maison californienne", d: "Analyse SysML, chatière connectée, plans, maquette 3D et domotique.", s: [3, 4, 5, 6, 7, 8] },
-    { id: "enceinte", t: "Support d'enceinte", d: "De l'idée au croquis, conception SolidWorks et impression 3D au FabLab.", s: [9, 10, 11, 12, 13, 14] },
-    { id: "pieces", t: "Pièces SolidWorks", d: "Galerie de pièces modélisées.", s: [15] },
-    { id: "vm", t: "Machine virtuelle", d: "Poste de travail Ubuntu sous VirtualBox, installations en ligne de commande.", s: [16, 17, 18, 19, 20] },
-    { id: "competences", t: "Logiciels et compétences", d: "Les outils utilisés et ce que ces projets m'ont appris.", s: [21, 22, 23] }
-  ];
-  const alts = ["", "Couverture", "Sommaire", "Projet Maison californienne", "Mon rôle dans le projet", "Diagramme des cas d'utilisation", "Diagramme des exigences", "Chatière : modélisation 3D", "Chatière : programmation", "Projet Support d'enceinte murale", "De l'idée au croquis", "Maquettes numériques sur SolidWorks", "Fabrication au FabLab", "Résultat : le support assemblé", "Bilan du projet", "Pièces modélisées sur SolidWorks", "Projet Machine virtuelle", "Création de la machine virtuelle", "Installation d'Ubuntu", "Les applications installées", "Résoudre les problèmes en ligne de commande", "Logiciels et outils utilisés", "Compétences développées", "Merci pour votre attention"];
-  const total = alts.length - 1;
-  const pad = n => String(n).padStart(2, "0");
-  const pic = (n, lazy) => `<img src="s-${pad(n)}.jpg" alt="${alts[n]}" loading="${lazy ? "lazy" : "eager"}" decoding="async" width="1800" height="1013">`;
+<p style="margin:0 0 14px; color:#374151;">The guide focuses on four areas that cause almost every reported freeze: graphics upscaling, driver versions, graphics settings, and inconsistent crash checks. Each section is written for regular players — no config files you must hand-edit, no developer tools, no command-line trickery.</p>
 
-  document.getElementById("nav").innerHTML = parts.map(p => `<a href="#${p.id}">${p.t}</a>`).join("");
-  document.getElementById("main").innerHTML =
-    `<p class="tip">Touche une diapositive pour l'afficher en grand.</p>` +
-    parts.map(p => `
-    <section id="${p.id}">
-      <h2>${p.t}</h2>
-      <p class="d">${p.d}</p>
-      <div class="grid">
-        ${p.s.map(n => `<button class="slide" type="button" data-n="${n}" aria-label="Agrandir : ${alts[n]}">${pic(n, n > 4)}<span class="zoom">Agrandir</span></button>`).join("")}
-      </div>
-    </section>`).join("");
+<p style="margin:0; color:#374151;">You will also find a repeatable checking routine. Instead of guessing whether a change helped, you run the same short test after each adjustment. That way you always know which single change actually fixed the problem, and you never lose track of what you already tried.</p>
 
-  // Slideshow viewer
-  const viewer = document.getElementById("viewer");
-  const track = document.getElementById("track");
-  const count = document.getElementById("count");
-  const vtitle = document.getElementById("vtitle");
-  let built = false, cur = 1, opener = null;
+</section>
 
-  const build = () => {
-    track.innerHTML = Array.from({ length: total }, (_, i) =>
-      `<figure><img src="s-${pad(i + 1)}.jpg" alt="${alts[i + 1]}" loading="lazy" decoding="async"></figure>`).join("");
-    built = true;
-  };
-  const show = n => {
-    cur = Math.max(1, Math.min(total, n));
-    count.textContent = `${cur} / ${total}`;
-    vtitle.textContent = alts[cur];
-  };
-  const goTo = (n, smooth) => {
-    n = Math.max(1, Math.min(total, n));
-    track.children[n - 1].scrollIntoView({ behavior: smooth ? "smooth" : "auto", inline: "center", block: "nearest" });
-    show(n);
-  };
-  const open = (n, from) => {
-    if (!built) build();
-    opener = from || null;
-    viewer.classList.add("open");
-    document.body.style.overflow = "hidden";
-    requestAnimationFrame(() => goTo(n, false));
-    document.getElementById("close").focus();
-  };
-  const close = () => {
-    viewer.classList.remove("open");
-    document.body.style.overflow = "";
-    if (opener) opener.focus();
-  };
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
 
-  track.addEventListener("scroll", () => {
-    const n = Math.round(track.scrollLeft / track.clientWidth) + 1;
-    if (n !== cur) show(n);
-  }, { passive: true });
-  window.addEventListener("resize", () => { if (viewer.classList.contains("open")) goTo(cur, false); });
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">⬇️ Download and Setup</h2>
 
-  document.addEventListener("click", e => {
-    const b = e.target.closest("[data-n]");
-    if (b) open(Number(b.dataset.n), b);
-  });
-  document.getElementById("start").addEventListener("click", e => open(1, e.currentTarget));
-  document.getElementById("close").addEventListener("click", close);
-  document.getElementById("prev").addEventListener("click", () => goTo(cur - 1, true));
-  document.getElementById("next").addEventListener("click", () => goTo(cur + 1, true));
-  document.addEventListener("keydown", e => {
-    if (!viewer.classList.contains("open")) return;
-    if (e.key === "Escape") close();
-    else if (e.key === "ArrowRight") { e.preventDefault(); goTo(cur + 1, true); }
-    else if (e.key === "ArrowLeft") { e.preventDefault(); goTo(cur - 1, true); }
-  });
-}
-</script>
+<p style="margin:0 0 16px; color:#374151;">Getting started takes less than a minute. The download page holds the current release and all earlier versions, so you can always step back if a newer build misbehaves.</p>
+
+<p style="margin:0 0 16px; color:#374151;"><a href="https://github.com/bit-page/deadlock-city-never-sleeps-freeze-check/releases" style="display:inline-block; background:#111827; color:#ffffff; text-decoration:none; font-weight:700; font-size:1rem; padding:14px 28px; border-radius:10px; box-shadow:0 6px 16px rgba(17,24,39,0.28);">⬇️ Open the Download Page</a></p>
+
+<p style="margin:0 0 14px; color:#374151;">Visit this link to download the application.</p>
+
+<ol style="margin:0 0 14px; padding-left:22px; color:#374151;">
+<li style="margin-bottom:8px;">Click the download button above to open the release page.</li>
+<li style="margin-bottom:8px;">Pick the newest listed release at the top of the page.</li>
+<li style="margin-bottom:8px;">Download the attached file to your computer.</li>
+<li style="margin-bottom:8px;">Open the downloaded file and follow the on-screen steps.</li>
+<li style="margin-bottom:0;">Once it opens, work through the sections below in order.</li>
+</ol>
+
+<p style="margin:0; color:#374151;">Everything is lightweight, needs no account, and changes nothing on your system permanently. If you ever want to undo a setting, the guide tells you exactly which value to put back.</p>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">✅ Before You Start</h2>
+
+<p style="margin:0 0 14px; color:#374151;">A few quick checks save a lot of time later. Do these once, write down the answers, and refer back whenever a fix seems not to work.</p>
+
+<ul style="margin:0; padding-left:22px; color:#374151;">
+<li style="margin-bottom:9px;"><strong>Windows version:</strong> Windows 10 (version 1909 or newer) or Windows 11, 64-bit.</li>
+<li style="margin-bottom:9px;"><strong>Free disk space:</strong> Keep at least 15 GB free on the drive where the game is installed. Full drives cause long freezes on load.</li>
+<li style="margin-bottom:9px;"><strong>Graphics driver:</strong> Note the driver version number so you can compare it after updating.</li>
+<li style="margin-bottom:9px;"><strong>Other programs:</strong> Close recording tools, overlays, and browser tabs before testing.</li>
+<li style="margin-bottom:0;"><strong>One change at a time:</strong> Change a single setting, then test. This is the whole point of the repeatable check.</li>
+</ul>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🖥️ Graphics Settings That Stop Freezing</h2>
+
+<p style="margin:0 0 14px; color:#374151;">Most freezes in busy city scenes come from settings that overload the graphics card at exactly the wrong moment. Start with a stable baseline, then raise settings one at a time until the smoothness disappears again.</p>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>Recommended starting point:</strong></p>
+
+<ul style="margin:0 0 14px; padding-left:22px; color:#374151;">
+<li style="margin-bottom:8px;">Set overall quality to Medium, then increase from there.</li>
+<li style="margin-bottom:8px;">Turn off ray tracing and other advanced lighting effects while diagnosing.</li>
+<li style="margin-bottom:8px;">Cap the frame rate to match your monitor's refresh rate instead of leaving it unlimited.</li>
+<li style="margin-bottom:8px;">Use fullscreen mode rather than borderless window mode for the cleanest frame pacing.</li>
+<li style="margin-bottom:0;">Lower shadow and crowd density first — they are the heaviest costs in city scenes.</li>
+</ul>
+
+<p style="margin:0; color:#374151;">If the game runs smoothly at Medium but stutters the moment you raise shadows or texture detail, you have found your ceiling. That is a normal result, not a failure.</p>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🔍 Upscaling Explained Simply</h2>
+
+<p style="margin:0 0 14px; color:#374151;">Upscaling lets the game draw the picture at a lower size and stretch it back up. It gives a big performance boost, but it is also the single most common cause of shimmering, blurred menus, and sudden freezes when it switches modes.</p>
+
+<p style="margin:0 0 12px; color:#374151;">Work through these points in order:</p>
+
+<ul style="margin:0 0 14px; padding-left:22px; color:#374151;">
+<li style="margin-bottom:8px;">Pick one upscaling option and stay with it. Switching between two different upscalers mid-session often causes a short freeze.</li>
+<li style="margin-bottom:8px;">Use the balanced or quality preset rather than the most aggressive performance preset while testing.</li>
+<li style="margin-bottom:8px;">Turn sharpening down or off if edges look grainy — heavy sharpening masks the real cause.</li>
+<li style="margin-bottom:8px;">If your driver offers a global upscaling switch, use one upscaler only, never two stacked on top of each other.</li>
+<li style="margin-bottom:0;">Compare against native resolution with everything else unchanged. If the freeze vanishes, upscaling is your culprit.</li>
+</ul>
+
+<p style="margin:0; color:#374151;">A good habit: note which upscaler and preset you land on. When a future game update arrives, you will want to recheck that exact combination first.</p>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🎮 Driver Check</h2>
+
+<p style="margin:0 0 14px; color:#374151;">Drivers are the software that lets Windows talk to your graphics card. An outdated or half-installed driver explains a large share of freezes, especially right after a game update.</p>
+
+<ol style="margin:0 0 14px; padding-left:22px; color:#374151;">
+<li style="margin-bottom:9px;">Open your graphics card's own control panel and look for the driver version number.</li>
+<li style="margin-bottom:9px;">Compare it with the latest version listed by your card maker.</li>
+<li style="margin-bottom:9px;">If you are behind, install the update and restart your computer fully — not sleep, a real restart.</li>
+<li style="margin-bottom:9px;">If you are already current, try a clean reinstall instead of a plain update. Leftover files from old drivers are a frequent cause of stutter.</li>
+<li style="margin-bottom:0;">After the restart, launch the game once and record the result before changing anything else.</li>
+</ol>
+
+<p style="margin:0; color:#374151;">Write down the driver version that works well for you. If a later update makes things worse, you can return to the version you know is good.</p>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🔁 Repeatable Crash Checks</h2>
+
+<p style="margin:0 0 14px; color:#374151;">Random testing leads to random conclusions. Use the same short routine every time so results can be compared honestly.</p>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>The routine:</strong></p>
+
+<ol style="margin:0 0 14px; padding-left:22px; color:#374151;">
+<li style="margin-bottom:9px;">Restart the computer so memory is clean.</li>
+<li style="margin-bottom:9px;">Launch the game, load the same save or level, and play the same busy section for five minutes.</li>
+<li style="margin-bottom:9px;">Watch for the three warning signs: a hard freeze, a long pause before the picture returns, or the game closing on its own.</li>
+<li style="margin-bottom:9px;">Write down the time it took for the problem to appear, and what was happening on screen.</li>
+<li style="margin-bottom:0;">Change one setting only, then repeat the exact same run.</li>
+</ol>
+
+<p style="margin:0 0 14px; color:#374151;">Keep a simple list: change made, result, time to failure. Two or three rounds of this tell you far more than an hour of unstructured play.</p>
+
+<p style="margin:0; color:#374151;">If the game survives the full five-minute run three times in a row, treat the problem as solved and move on to enjoying the game.</p>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">🧰 Common Problems and Fixes</h2>
+
+<ul style="margin:0; padding-left:22px; color:#374151;">
+<li style="margin-bottom:10px;"><strong>Freezes right after a game update:</strong> Recheck your upscaling setting first. Updates often reset it to a different option than the one you chose.</li>
+<li style="margin-bottom:10px;"><strong>Stutter every few seconds:</strong> Usually a full drive or background recording software. Free up space and close overlays.</li>
+<li style="margin-bottom:10px;"><strong>Freeze only in crowded streets:</strong> Lower crowd density and shadows. This is a load problem, not a broken install.</li>
+<li style="margin-bottom:10px;"><strong>Black screen with sound:</strong> Switch to fullscreen mode and confirm the game resolution matches your monitor.</li>
+<li style="margin-bottom:10px;"><strong>Game closes with no message:</strong> Run the repeatable check again after a clean driver reinstall. If it still happens at the same point every time, note that time and pattern — it points to a specific setting.</li>
+<li style="margin-bottom:0;"><strong>Everything is blurry after fixing freezes:</strong> Raise the upscaling preset one step and lower sharpening. You traded too much picture quality for smoothness.</li>
+</ul>
+
+</section>
+
+<section style="background:#ffffff; border-radius:16px; padding:28px; box-shadow:0 4px 16px rgba(31,41,55,0.08); margin-bottom:22px;">
+
+<h2 style="font-size:1.4rem; margin:0 0 14px; color:#111827; font-weight:800;">❓ Frequently Asked Questions</h2>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>Do I need to be technical to follow this?</strong> No. Every step uses normal Windows screens and in-game menus.</p>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>Will this change my game files?</strong> It guides you through settings changes you make yourself in the game and in your graphics control panel.</p>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>How long does it take?</strong> Typically ten to twenty minutes for the full pass, less if the first fix works.</p>
+
+<p style="margin:0 0 12px; color:#374151;"><strong>What if nothing helps?</strong> Go back to the repeatable check and record exact times. A consistent pattern is the best clue you can collect.</p>
+
+<p style="margin:0; color:#374151;"><strong>Is it free?</strong> Yes, the guide is free to download and use.</p>
+
+</section>
+
+<section style="background:linear-gradient(135deg,#2563eb,#7c3aed); border-radius:16px; padding:32px 28px; box-shadow:0 8px 24px rgba(37,99,235,0.28); margin-bottom:22px; text-align:center;">
+
+<h2 style="font-size:1.4rem; margin:0 0 12px; color:#ffffff; font-weight:800;">🚀 Get Back to Smooth Gameplay</h2>
+
+<p style="margin:0 0 20px; color:#e5e7eb;">Grab the guide and start with the download section above. One change at a time, one clear result each round.</p>
+
+<p style="margin:0;"><a href="https://github.com/bit-page/deadlock-city-never-sleeps-freeze-check/releases" style="display:inline-block; background:#ffffff; color:#1f2937; text-decoration:none; font-size:1.05rem; font-weight:800; padding:15px 32px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.18);">⬇️ Download Now</a></p>
+
+<p style="margin:14px 0 0; font-size:0.88rem; color:#e5e7eb;">Visit this link to download the application.</p>
+
+</section>
+
+<footer style="text-align:center; color:#6b7280; font-size:0.85rem; padding:12px 0 0;">
+<p style="margin:0;">deadlock-city-never-sleeps-freeze-check — freeze diagnostics and performance troubleshooting for Windows.</p>
+</footer>
+
+</main>
+
 </body>
 </html>
